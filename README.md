@@ -27,4 +27,4 @@ The following projects are presented as high-level portfolio summaries. Their so
 
 ## Connect
 
-[GitHub profile](https://github.com/vasilisnousis01) · [LinkedIn](https://www.linkedin.com/in/vasilis-nousis-46b9b83b5/)
+[GitHub profile](https://github.com/vasilisnousis01) · [LinkedIn](https://www.linkedin.com/in/vasilis-nousis/)
